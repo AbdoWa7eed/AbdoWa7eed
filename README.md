@@ -24,7 +24,7 @@
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" height="40" alt="Android" />
-  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,gradle,dart,flutter,swift,c,cpp,firebase,sqlite,docker,git,github,figma&perline=15" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,gradle,dart,flutter,swift,c,cpp,firebase,sqlite,git,github,figma&perline=15" alt="Tech stack icons" />
   <br>
   <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
   <img src="https://img.shields.io/badge/Clean%20Architecture-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Clean Architecture" />
@@ -35,6 +35,7 @@
   <img src="https://img.shields.io/badge/Room-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Room" />
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
   <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD" />
+    <img src="https://img.shields.io/badge/Docker-2088FF?style=for-the-badge&logo=docker&logoColor=white" alt="docker" />
   <img src="https://img.shields.io/badge/Fastlane-00C853?style=for-the-badge" alt="Fastlane" 
 
 </p>
