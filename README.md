@@ -1,32 +1,50 @@
-## Hi, I'm Abdelrahman 👋
-<img align="right" alt="GIF" height="160px" src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" />
+<div align="center">
 
-- Flutter Developer | Java Developer | Software engineer :robot:
-## Education 👨‍🎓
-- Systems and Computers Engineering. :man_technologist:
-- Al-Azhar University. 🏛️
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Abdelrahman%20Waheed&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Android%20%E2%80%A2%20Flutter%20%E2%80%A2%20iOS&descAlignY=60&descSize=18" alt="Header" width="100%" />
 
-## About Me 🙋‍♂️
-🧠 Problem Solving | ⚽ Soccer | 👨‍💻 Coding
-- From Egypt - Giza
-### Languages, Frameworks, and Tools
-![Flutter](https://img.shields.io/badge/-Flutter-white?style=flat&logo=flutter&logoColor=blue)
-![Dart](https://img.shields.io/badge/-Dart-white?style=flat&logo=dart&logoColor=blue)
-![Java](https://img.shields.io/badge/-Java-white?style=flat&logo=java)
-![Spring Boot](https://img.shields.io/badge/-SpringBoot-white?style=flat&logo=Spring)
-![C++](https://img.shields.io/badge/-C++-white?style=flat&logo=c%2B%2B&logoColor=blue)
-<br>
-![Firebase](https://img.shields.io/badge/-Firebase-white?style=flat&logo=firebase&logoColor=yellow)
-![Git](https://img.shields.io/badge/-Git-white?style=flat&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/-GitHub-white?style=flat&logo=github&logoColor=black)
-![Visual Studio Code](https://img.shields.io/badge/-VSCode-white?style=flat&logo=visual-studio-code&logoColor=blue)
-![Android Studio](https://img.shields.io/badge/-Android%20Studio-white?style=flat&logo=android-studio&logoColor=green)
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3DDC84&center=true&vCenter=true&width=700&lines=Mobile+Developer+%F0%9F%93%B1;Building+offline-first+apps+%F0%9F%8C%90;Clean+Architecture+%26+CI%2FCD+%E2%9A%99%EF%B8%8F;Open+to+opportunities+%F0%9F%9A%80" alt="Typing SVG" />
+</a>
 
+<a href="https://github.com/AbdoWa7eed">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AbdoWa7eed&theme=github_dark" alt="Profile Summary" />
+</a>
 
-## Contact Me :
-[![LinkedIn](https://img.shields.io/badge/-LINKEDIN-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelrhman-waheed-b82abb234/)
-[![Telegram](https://img.shields.io/badge/-TELEGRAM-blue?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Abdo_Wa7Eed)
-[![Gmail](https://img.shields.io/badge/-GMAIL-blue?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdelrahman.waheed198@gmail.com)
-[![Codeforces](https://img.shields.io/badge/-CODEFORCES-white?color=blue&style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Abdo_Wa7eed)
+</div>
 
+## 👋 About Me
 
+- 📱 **Mobile Developer** focused on **Android (Kotlin, Jetpack Compose)** and **Flutter**, with hands-on **iOS (Swift)** experience
+- 🏗️ I build scalable, production-ready apps using **Clean Architecture**, **MVVM / MVI / BLoC**, and **offline-first** design
+- 🎓 B.Eng. Systems & Computers Engineering (Excellent with Honors), **Al-Azhar University**
+- 🎓 Mobile Applications Development (Native) Diploma, **ITI** — Graduate (2025 – 2026)
+- 📍 Based in **Cairo, Egypt**
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" height="40" alt="Android" />
+  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,gradle,dart,flutter,swift,c,cpp,firebase,sqlite,docker,git,github,figma&perline=15" alt="Tech stack icons" />
+  <br>
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+  <img src="https://img.shields.io/badge/Clean%20Architecture-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Clean Architecture" />
+  <img src="https://img.shields.io/badge/MVVM%2FMVI-7F52FF?style=for-the-badge" alt="MVVM/MVI" />
+  <img src="https://img.shields.io/badge/Coroutines-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Coroutines" />
+  <img src="https://img.shields.io/badge/Retrofit-48B983?style=for-the-badge" alt="Retrofit" />
+  <img src="https://img.shields.io/badge/REST%20APIs-2C5364?style=for-the-badge" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/Room-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Room" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD" />
+  <img src="https://img.shields.io/badge/Fastlane-00C853?style=for-the-badge" alt="Fastlane" 
+
+</p>
+
+## 🌐 Let's Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/abdelrhman-waheed-b82abb234/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:abdelrahman.waheed198@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://t.me/Abdo_Wa7Eed"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" alt="Footer" width="100%" />
