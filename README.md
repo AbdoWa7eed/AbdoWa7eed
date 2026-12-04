@@ -1,10 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Abdelrahman%20Waheed&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Android%20%E2%80%A2%20Flutter%20%E2%80%A2%20iOS&descAlignY=60&descSize=18" alt="Header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Abdelrahman%20Waheed&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Android%20%E2%80%A2%20Flutter%20%E2%80%A2%20iOS&descAlignY=60&descSize=16" alt="Header" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3DDC84&center=true&vCenter=true&width=700&lines=Mobile+Developer+%F0%9F%93%B1;Building+offline-first+apps+%F0%9F%8C%90;Clean+Architecture+%26+CI%2FCD+%E2%9A%99%EF%B8%8F;Open+to+opportunities+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=3DDC84&center=true&vCenter=true&width=650&lines=Mobile+Applications+Developer;Building+Apps+That+Feel+Right;Clean+Architecture+%7C+MVVM;Code.+Ship.+Repeat." alt="Typing SVG" />
 </a>
+ 
 
 <a href="https://github.com/AbdoWa7eed">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AbdoWa7eed&theme=github_dark" alt="Profile Summary" />
@@ -16,8 +17,8 @@
 
 - 📱 **Mobile Developer** focused on **Android (Kotlin, Jetpack Compose)** and **Flutter**, with hands-on **iOS (Swift)** experience
 - 🏗️ I build scalable, production-ready apps using **Clean Architecture**, **MVVM / MVI / BLoC**, and **offline-first** design
-- 🎓 B.Eng. Systems & Computers Engineering (Excellent with Honors), **Al-Azhar University**
-- 🎓 Mobile Applications Development (Native) Diploma, **ITI** — Graduate (2025 – 2026)
+- 🎓 B.Eng. Systems & Computers Engineering, **Al-Azhar University**
+- 🎓 9-Month Diploma – Mobile Applications Development (Native), **Information Technology Institute (ITI)** — Graduate (2025 – 2026)
 - 📍 Based in **Cairo, Egypt**
 
 ## 🛠️ Tech Stack
